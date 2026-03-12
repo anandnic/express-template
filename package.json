@@ -1,0 +1,32 @@
+{
+  "name": "express-template",
+  "version": "1.0.0",
+  "description": "express template",
+  "keywords": [
+    "express-template",
+    "boilerplate"
+  ],
+  "homepage": "https://github.com/anandnic/express-template#readme",
+  "bugs": {
+    "url": "https://github.com/anandnic/express-template/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/anandnic/express-template.git"
+  },
+  "license": "MIT",
+  "author": "Anand Dey",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server",
+    "dev": "node --watch --env-file=.env server",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "colors": "^1.4.0",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
